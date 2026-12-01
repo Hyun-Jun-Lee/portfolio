@@ -22,7 +22,7 @@ export function MoreProjectCard({ project, language, children }: MoreProjectCard
   const detailsId = useId();
 
   return (
-    <article className="flex min-h-[210px] w-[82vw] max-w-[400px] shrink-0 snap-start flex-col rounded-xl border border-white/10 bg-surface sm:w-[360px] lg:w-[390px]">
+    <article className="mb-5 inline-flex w-full break-inside-avoid flex-col rounded-xl border border-white/10 bg-surface align-top transition-[border-color,background-color] duration-150 hover:border-white/25 hover:bg-surface-mid">
       <div className="px-6 pt-6">
         <span className="block font-mono text-[13px] text-silver">{project.period}</span>
         <h3 className="mt-5 text-lg font-medium text-white">{translate(language, project.name)}</h3>

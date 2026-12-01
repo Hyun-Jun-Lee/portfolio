@@ -445,38 +445,37 @@ export default function Home() {
           <div className="max-w-[1200px] mx-auto px-5 md:px-10">
             <SectionHeader title="Projects" />
 
-            <div className="grid grid-cols-1 gap-4">
-              {projects.filter((project) => project.featured).map((project) => (
+            <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
+              {projects.filter((project) => project.featured).map((project, index) => (
                 <article
                   key={project.name}
                   className="featured-project min-w-0"
                 >
-                  <div className="featured-project-card h-full rounded-xl border border-white/10 bg-surface p-6 md:p-8">
-                    <div className="mb-5 flex flex-wrap items-baseline gap-x-4 gap-y-1">
+                  <div className="featured-project-card h-full rounded-xl border border-green/35 bg-surface p-6 md:p-8">
+                    <div className="mb-8 flex items-center justify-between gap-4 border-b border-white/10 pb-5">
+                      <span className="font-mono text-[11px] font-medium tracking-[0.16em] text-green">
+                        FEATURED / 0{index + 1}
+                      </span>
                       <span className="font-mono text-[13px] text-silver">{project.period}</span>
-                      <span className="text-sm text-silver">{translate(language, project.role)}</span>
                     </div>
                     <div>
-                      <h3 className="mb-2 text-xl font-semibold text-white">{translate(language, project.name)}</h3>
-                      <p className="mb-5 max-w-[76ch] text-sm leading-relaxed text-silver">
+                      <p className="mb-3 text-sm text-silver">{translate(language, project.role)}</p>
+                      <h3 className="mb-4 max-w-[22ch] text-[clamp(22px,2.4vw,30px)] font-semibold leading-tight tracking-[-0.025em] text-white">{translate(language, project.name)}</h3>
+                      <p className="mb-6 max-w-[58ch] text-sm leading-relaxed text-silver">
                         {translate(language, project.description)}
                       </p>
-                      <ProjectBody project={project} previewCount={3} />
+                      <ProjectBody project={project} previewCount={2} />
                     </div>
                   </div>
                 </article>
               ))}
             </div>
 
-            <div className="mt-12 flex items-baseline justify-between gap-4">
+            <div className="mt-14 border-t border-white/10 pt-7">
               <h3 className="text-base font-semibold text-white">More Projects</h3>
-              <p className="text-xs text-silver">{translate(language, "좌우로 스크롤해 더 보기")}</p>
             </div>
             <div
-              className="project-rail mt-4 flex snap-x snap-proximity items-start gap-4 overflow-x-auto pb-5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green"
-              role="region"
-              aria-label={translate(language, "그 외 프로젝트, 가로로 스크롤")}
-              tabIndex={0}
+              className="mt-5 columns-1 gap-5 md:columns-2"
             >
               {projects.filter((project) => !project.featured).map((project) => (
                 <MoreProjectCard key={project.name} project={project} language={language}>

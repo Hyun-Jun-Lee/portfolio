@@ -62,12 +62,6 @@ body {
   mask-image: linear-gradient(to bottom, #000 0%, #000 78%, transparent 100%);
 }
 
-.project-rail {
-  overscroll-behavior-inline: contain;
-  scrollbar-width: thin;
-  scrollbar-color: var(--color-light-border) var(--color-surface-mid);
-}
-
 @media (hover: hover) {
   .featured-project {
     position: relative;
