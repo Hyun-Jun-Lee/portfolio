@@ -1,7 +1,5 @@
 import type { Metadata } from "next";
-import { Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google";
-import { Navigation } from "./components/Navigation";
-import { LanguageProvider } from "./components/LanguageProvider";
+import { Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 
 const plusJakartaSans = Plus_Jakarta_Sans({
@@ -9,39 +7,23 @@ const plusJakartaSans = Plus_Jakarta_Sans({
   subsets: ["latin"],
 });
 
-const jetbrainsMono = JetBrains_Mono({
-  variable: "--font-jetbrains-mono",
-  subsets: ["latin"],
-});
-
 export const metadata: Metadata = {
-  title: "이현준 | Product Engineer",
+  title: "exampler — 기업의 문서와 운영 업무를 AI로 연결합니다",
   description:
-    "기획부터 배포까지, LLM 기반 프로덕트를 직접 설계하고 운영하는 Product Engineer입니다.",
-  metadataBase: new URL("https://juniverse.pro"),
+    "엑셈플러는 AI 에이전트, 업무 자동화, 데이터 파이프라인을 설계하고 구현하는 AX 개발 스튜디오입니다.",
   openGraph: {
-    title: "이현준 | Product Engineer",
+    title: "exampler — 기업의 문서와 운영 업무를 AI로 연결합니다",
     description:
-      "기획부터 배포까지, LLM 기반 프로덕트를 직접 설계하고 운영하는 Product Engineer입니다.",
-    url: "https://juniverse.pro",
-    siteName: "이현준 Portfolio",
+      "AI를 실제 업무에 연결합니다. AI 에이전트부터 데이터 파이프라인, 웹·앱 개발까지.",
+    siteName: "exampler · 엑셈플러",
     locale: "ko_KR",
     type: "website",
-    images: [
-      {
-        url: "/profile-hero.jpeg",
-        width: 4032,
-        height: 3024,
-        alt: "이현준",
-      },
-    ],
   },
   twitter: {
     card: "summary",
-    title: "이현준 | Product Engineer",
+    title: "exampler — 기업의 문서와 운영 업무를 AI로 연결합니다",
     description:
-      "기획부터 배포까지, LLM 기반 프로덕트를 직접 설계하고 운영하는 Product Engineer입니다.",
-    images: ["/profile-hero.jpeg"],
+      "AI 에이전트, 업무 자동화, 데이터 파이프라인을 설계하고 구현하는 AX 개발 스튜디오.",
   },
   robots: { index: true, follow: true },
 };
@@ -54,13 +36,10 @@ export default function RootLayout({
   return (
     <html
       lang="ko"
-      className={`${plusJakartaSans.variable} ${jetbrainsMono.variable} h-full antialiased`}
+      className={`${plusJakartaSans.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
-        <LanguageProvider>
-          <Navigation />
-          {children}
-        </LanguageProvider>
+        {children}
       </body>
     </html>
   );
