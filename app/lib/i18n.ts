@@ -1,6 +1,18 @@
 export type Language = "ko" | "en";
 
 const english: Record<string, string> = {
+  "tomatalk · 관심사 기반 AI 회화 학습 앱":
+    "tomatalk · Interest-Based AI Conversation Learning App",
+  "관심사 기반 자유 대화와 상황별 롤플레이, 음성 입출력·문법 피드백을 제공하는 App Store 출시 영어·한국어 회화 학습 앱":
+    "An English and Korean conversation-learning app released on the App Store, offering interest-based free chat, situational roleplay, voice input and output, and grammar feedback.",
+  "Flutter 앱과 FastAPI 백엔드를 설계·구현하고, 인증·배포를 연결해 iOS App Store 출시":
+    "Designed and built a Flutter app and FastAPI backend, integrated authentication and deployment, and released the app on the iOS App Store.",
+  "관심 주제의 검색 결과를 요약·대화 방향·첫 질문으로 구성하고, 생성 결과의 구조와 품질을 검증하는 대화 준비 파이프라인 구현":
+    "Built a conversation-preparation pipeline that turns topic search results into summaries, conversation directions, and opening questions, with validation of output structure and quality.",
+  "STT·LLM·TTS를 연결한 음성 대화와 스트리밍 응답, 비동기 문법 피드백으로 회화 학습 흐름 구성":
+    "Built a conversation-learning flow with STT, LLM, and TTS integration, streaming responses, and asynchronous grammar feedback.",
+  "짧은 언어 학습 콘텐츠 생성·검증·발행을 자동화하고, iOS 홈 화면 위젯에서 학습 콘텐츠와 최근 대화에 접근하는 기능 구현":
+    "Automated the generation, validation, and publishing of short language-learning content, and built iOS home-screen widget access to learning content and recent conversations.",
   "SK Hynix · 비정형 문서 Asset Context 생성 AI Agent":
     "SK hynix · AI Agent for Unstructured Document Asset Context",
   "AI Engineering, 비정형 담당": "AI Engineering, Unstructured Data",

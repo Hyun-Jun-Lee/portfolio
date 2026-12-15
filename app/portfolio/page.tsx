@@ -63,8 +63,30 @@ const projects = [
     featured: true,
   },
   {
+    name: "tomatalk · 관심사 기반 AI 회화 학습 앱",
+    type: "Personal",
+    role: "Fullstack",
+    description:
+      "관심사 기반 자유 대화와 상황별 롤플레이, 음성 입출력·문법 피드백을 제공하는 App Store 출시 영어·한국어 회화 학습 앱",
+    highlights: [
+      "Flutter 앱과 FastAPI 백엔드를 설계·구현하고, 인증·배포를 연결해 iOS App Store 출시",
+      "관심 주제의 검색 결과를 요약·대화 방향·첫 질문으로 구성하고, 생성 결과의 구조와 품질을 검증하는 대화 준비 파이프라인 구현",
+      "STT·LLM·TTS를 연결한 음성 대화와 스트리밍 응답, 비동기 문법 피드백으로 회화 학습 흐름 구성",
+      "짧은 언어 학습 콘텐츠 생성·검증·발행을 자동화하고, iOS 홈 화면 위젯에서 학습 콘텐츠와 최근 대화에 접근하는 기능 구현",
+    ],
+    keywords: [
+      "Flutter / FastAPI",
+      "LLM Pipeline",
+      "Voice Streaming",
+      "Content Automation",
+      "iOS Widget",
+    ],
+    website: "https://apps.apple.com/app/id6804221966",
+    github: null,
+    featured: false,
+  },
+  {
     name: "MMA-Savant",
-    period: "2025.09 ~",
     type: "Personal",
     role: "Fullstack",
     description: "MMA 경기 데이터 수집 / 분석 / AI 챗봇 플랫폼",
@@ -89,7 +111,6 @@ const projects = [
   },
   {
     name: "Signal.AI",
-    period: "2025.12 ~ 2026.02",
     type: "Personal",
     role: "Fullstack",
     description: "AI 기반 대화 및 점성술 분석 플랫폼",
@@ -112,7 +133,6 @@ const projects = [
   },
   {
     name: "AI 응답 블라인드 평가 시스템",
-    period: "2025.03 ~ 2025.12",
     type: "Company",
     role: "Fullstack",
     description:
@@ -136,7 +156,6 @@ const projects = [
   },
   {
     name: "콘텐츠 분류 자동화 파이프라인",
-    period: "2024.09 ~ 2025.09",
     type: "Company",
     role: "Backend",
     description:
@@ -160,7 +179,6 @@ const projects = [
   },
   {
     name: "사내 데이터셋 통합 관리 시스템",
-    period: "2024.07 ~ 2024.10",
     type: "Company",
     role: "Fullstack",
     description:
@@ -184,7 +202,6 @@ const projects = [
   },
   {
     name: "BISKIT",
-    period: "2023.09 ~ 2024.05",
     type: "Team",
     role: "Backend",
     description: "유학생 소셜링 어플리케이션",
@@ -207,7 +224,6 @@ const projects = [
   },
   {
     name: "DB 감사 로그 수집 / 분석 솔루션",
-    period: "2022.12 ~ 2024.02",
     type: "Company",
     role: "Backend & ETL",
     description: "기업 DB를 모니터링하여 IT 내부 통제 감사를 대응하기 위한 솔루션",
